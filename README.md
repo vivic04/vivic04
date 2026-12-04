@@ -11,7 +11,7 @@ I’m Vihaan Chugh, a 4th-year Computer Science student at the University of Tor
 
 📫 Reach me at vihaanchugh2811@gmail.com or check out my work here on GitHub!
 
-[![Vihaan's GitHub stats](https://github-readme-stats.vercel.app/api?username=vivic04)](https://github.com/anuraghazra/github-readme-stats)
+[![Vihaan's GitHub stats](https://github-stats-extended.vercel.app/api?username=vivic04&theme=radical)
 <!--
 
 
